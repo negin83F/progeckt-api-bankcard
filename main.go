@@ -130,6 +130,6 @@ if err != nil {
 	return
 }
 
-w.Write([]byte("Card deleted successfully"))
+w.Write([]byte("Card deleted successfully")
 }
 
